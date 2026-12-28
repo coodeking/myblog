@@ -31,6 +31,66 @@
       </tags>
   </entry>
   <entry>
+    <title>BERT与GPT：编码器与解码器的较量</title>
+    <url>/2025/11/10/BERT%E4%B8%8EGPT%EF%BC%9A%E7%BC%96%E7%A0%81%E5%99%A8%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%99%A8%E7%9A%84%E8%BE%83%E9%87%8F/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，BERT与GPT 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 BERT与GPT 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-BERT与GPT？"><a href="#什么是-BERT与GPT？" class="headerlink" title="什么是 BERT与GPT？"></a>什么是 BERT与GPT？</h3><p>简单来说，BERT与GPT 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, BERT与GPT!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>BERT与GPT 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>大模型</category>
+      </categories>
+      <tags>
+        <tag>大模型</tag>
+        <tag>技术分享</tag>
+        <tag>BERT与GPT</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>CSS3 Flexbox与Grid布局完全指南</title>
+    <url>/2025/12/13/CSS3-Flexbox%E4%B8%8EGrid%E5%B8%83%E5%B1%80%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，CSS3 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 CSS3 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-CSS3？"><a href="#什么是-CSS3？" class="headerlink" title="什么是 CSS3？"></a>什么是 CSS3？</h3><p>简单来说，CSS3 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, CSS3!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>CSS3 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>前端开发</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>前端开发</tag>
+        <tag>CSS3 Flexbox与Grid布局完全指南</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>AutoGen框架实战：自动化AI代理工作流</title>
     <url>/2025/09/02/AutoGen%E6%A1%86%E6%9E%B6%E5%AE%9E%E6%88%98%EF%BC%9A%E8%87%AA%E5%8A%A8%E5%8C%96AI%E4%BB%A3%E7%90%86%E5%B7%A5%E4%BD%9C%E6%B5%81/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，AutoGen框架实战 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 AutoGen框架实战 的核心原理与应用实践。</p>
@@ -88,36 +148,6 @@
       </tags>
   </entry>
   <entry>
-    <title>BERT与GPT：编码器与解码器的较量</title>
-    <url>/2025/11/10/BERT%E4%B8%8EGPT%EF%BC%9A%E7%BC%96%E7%A0%81%E5%99%A8%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%99%A8%E7%9A%84%E8%BE%83%E9%87%8F/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，BERT与GPT 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 BERT与GPT 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-BERT与GPT？"><a href="#什么是-BERT与GPT？" class="headerlink" title="什么是 BERT与GPT？"></a>什么是 BERT与GPT？</h3><p>简单来说，BERT与GPT 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, BERT与GPT!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>BERT与GPT 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>大模型</category>
-      </categories>
-      <tags>
-        <tag>大模型</tag>
-        <tag>技术分享</tag>
-        <tag>BERT与GPT</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Docker容器化部署实战指南</title>
     <url>/2026/01/08/Docker%E5%AE%B9%E5%99%A8%E5%8C%96%E9%83%A8%E7%BD%B2%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Docker容器化部署实战指南 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Docker容器化部署实战指南 的核心原理与应用实践。</p>
@@ -145,36 +175,6 @@
         <tag>技术分享</tag>
         <tag>后端架构</tag>
         <tag>Docker容器化部署实战指南</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>CSS3 Flexbox与Grid布局完全指南</title>
-    <url>/2025/12/13/CSS3-Flexbox%E4%B8%8EGrid%E5%B8%83%E5%B1%80%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，CSS3 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 CSS3 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-CSS3？"><a href="#什么是-CSS3？" class="headerlink" title="什么是 CSS3？"></a>什么是 CSS3？</h3><p>简单来说，CSS3 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, CSS3!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>CSS3 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>前端开发</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>前端开发</tag>
-        <tag>CSS3 Flexbox与Grid布局完全指南</tag>
       </tags>
   </entry>
   <entry>
@@ -208,33 +208,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Electron桌面应用开发实战</title>
-    <url>/2025/06/19/Electron%E6%A1%8C%E9%9D%A2%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E5%AE%9E%E6%88%98/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 Electron桌面应用开发实战 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 Electron桌面应用开发实战。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 Electron桌面应用开发实战 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// Electron桌面应用开发实战 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，Electron桌面应用开发实战 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>前端开发</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>前端开发</tag>
-        <tag>Electron桌面应用开发实战</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Flutter跨平台开发最佳实践</title>
     <url>/2025/12/19/Flutter%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BC%80%E5%8F%91%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Flutter跨平台开发最佳实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Flutter跨平台开发最佳实践 的核心原理与应用实践。</p>
@@ -262,6 +235,33 @@
         <tag>技术分享</tag>
         <tag>前端开发</tag>
         <tag>Flutter跨平台开发最佳实践</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Electron桌面应用开发实战</title>
+    <url>/2025/06/19/Electron%E6%A1%8C%E9%9D%A2%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E5%AE%9E%E6%88%98/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 Electron桌面应用开发实战 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 Electron桌面应用开发实战。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 Electron桌面应用开发实战 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// Electron桌面应用开发实战 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，Electron桌面应用开发实战 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>前端开发</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>前端开发</tag>
+        <tag>Electron桌面应用开发实战</tag>
       </tags>
   </entry>
   <entry>
@@ -463,33 +463,33 @@
       </tags>
   </entry>
   <entry>
-    <title>LeetCode高频面试题刷题指南</title>
-    <url>/2025/07/16/LeetCode%E9%AB%98%E9%A2%91%E9%9D%A2%E8%AF%95%E9%A2%98%E5%88%B7%E9%A2%98%E6%8C%87%E5%8D%97/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，LeetCode高频面试题刷题指南 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 LeetCode高频面试题刷题指南 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-LeetCode高频面试题刷题指南？"><a href="#什么是-LeetCode高频面试题刷题指南？" class="headerlink" title="什么是 LeetCode高频面试题刷题指南？"></a>什么是 LeetCode高频面试题刷题指南？</h3><p>简单来说，LeetCode高频面试题刷题指南 是一种… （此处省略500字技术细节）…</p>
+    <title>MongoDB分片与副本集架构设计</title>
+    <url>/2025/06/25/MongoDB%E5%88%86%E7%89%87%E4%B8%8E%E5%89%AF%E6%9C%AC%E9%9B%86%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，MongoDB分片与副本集架构设计 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 MongoDB分片与副本集架构设计 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-MongoDB分片与副本集架构设计？"><a href="#什么是-MongoDB分片与副本集架构设计？" class="headerlink" title="什么是 MongoDB分片与副本集架构设计？"></a>什么是 MongoDB分片与副本集架构设计？</h3><p>简单来说，MongoDB分片与副本集架构设计 是一种… （此处省略500字技术细节）…</p>
 <h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
 <li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
 <li><strong>易用性</strong>：API设计极其人性化。</li>
 <li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
 </ol>
 <h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, LeetCode高频面试题刷题指南!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, MongoDB分片与副本集架构设计!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
 
 <h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
 <p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>LeetCode高频面试题刷题指南 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>MongoDB分片与副本集架构设计 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
 <h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
 <li>官方文档</li>
 <li>GitHub Issues</li>
 </ol>
 ]]></content>
       <categories>
-        <category>算法与数据结构</category>
+        <category>后端架构</category>
       </categories>
       <tags>
         <tag>技术分享</tag>
-        <tag>算法与数据结构</tag>
-        <tag>LeetCode高频面试题刷题指南</tag>
+        <tag>后端架构</tag>
+        <tag>MongoDB分片与副本集架构设计</tag>
       </tags>
   </entry>
   <entry>
@@ -523,36 +523,6 @@
       </tags>
   </entry>
   <entry>
-    <title>MongoDB分片与副本集架构设计</title>
-    <url>/2025/06/25/MongoDB%E5%88%86%E7%89%87%E4%B8%8E%E5%89%AF%E6%9C%AC%E9%9B%86%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，MongoDB分片与副本集架构设计 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 MongoDB分片与副本集架构设计 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-MongoDB分片与副本集架构设计？"><a href="#什么是-MongoDB分片与副本集架构设计？" class="headerlink" title="什么是 MongoDB分片与副本集架构设计？"></a>什么是 MongoDB分片与副本集架构设计？</h3><p>简单来说，MongoDB分片与副本集架构设计 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, MongoDB分片与副本集架构设计!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>MongoDB分片与副本集架构设计 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>后端架构</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>后端架构</tag>
-        <tag>MongoDB分片与副本集架构设计</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Multi-Agent智能体协作系统设计</title>
     <url>/2025/03/23/Multi-Agent%E6%99%BA%E8%83%BD%E4%BD%93%E5%8D%8F%E4%BD%9C%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Multi-Agent智能体协作系统设计 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Multi-Agent智能体协作系统设计 的核心原理与应用实践。</p>
@@ -580,6 +550,36 @@
         <tag>大模型</tag>
         <tag>技术分享</tag>
         <tag>Multi-Agent智能体协作系统设计</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>LeetCode高频面试题刷题指南</title>
+    <url>/2025/07/16/LeetCode%E9%AB%98%E9%A2%91%E9%9D%A2%E8%AF%95%E9%A2%98%E5%88%B7%E9%A2%98%E6%8C%87%E5%8D%97/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，LeetCode高频面试题刷题指南 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 LeetCode高频面试题刷题指南 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-LeetCode高频面试题刷题指南？"><a href="#什么是-LeetCode高频面试题刷题指南？" class="headerlink" title="什么是 LeetCode高频面试题刷题指南？"></a>什么是 LeetCode高频面试题刷题指南？</h3><p>简单来说，LeetCode高频面试题刷题指南 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, LeetCode高频面试题刷题指南!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>LeetCode高频面试题刷题指南 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>算法与数据结构</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>算法与数据结构</tag>
+        <tag>LeetCode高频面试题刷题指南</tag>
       </tags>
   </entry>
   <entry>
@@ -637,6 +637,33 @@
         <tag>大模型</tag>
         <tag>技术分享</tag>
         <tag>NLP中的Tokenization技术详解</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Next.js 服务端渲染(SSR)实战</title>
+    <url>/2026/01/01/Next.js-%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%B8%B2%E6%9F%93(SSR)%E5%AE%9E%E6%88%98/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 Next.js 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 Next.js。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 Next.js 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// Next.js 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，Next.js 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>前端开发</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>前端开发</tag>
+        <tag>Next.js 服务端渲染(SSR)实战</tag>
       </tags>
   </entry>
   <entry>
@@ -917,6 +944,36 @@
       </tags>
   </entry>
   <entry>
+    <title>RAG检索增强生成技术最佳实践</title>
+    <url>/2025/01/23/RAG%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E6%8A%80%E6%9C%AF%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，RAG检索增强生成技术最佳实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 RAG检索增强生成技术最佳实践 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-RAG检索增强生成技术最佳实践？"><a href="#什么是-RAG检索增强生成技术最佳实践？" class="headerlink" title="什么是 RAG检索增强生成技术最佳实践？"></a>什么是 RAG检索增强生成技术最佳实践？</h3><p>简单来说，RAG检索增强生成技术最佳实践 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, RAG检索增强生成技术最佳实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>RAG检索增强生成技术最佳实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>大模型</category>
+      </categories>
+      <tags>
+        <tag>大模型</tag>
+        <tag>技术分享</tag>
+        <tag>RAG检索增强生成技术最佳实践</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>React 18 并发模式(Concurrent Mode)详解</title>
     <url>/2025/07/15/React-18-%E5%B9%B6%E5%8F%91%E6%A8%A1%E5%BC%8F(Concurrent-Mode)%E8%AF%A6%E8%A7%A3/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 React 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -944,33 +1001,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Next.js 服务端渲染(SSR)实战</title>
-    <url>/2026/01/01/Next.js-%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%B8%B2%E6%9F%93(SSR)%E5%AE%9E%E6%88%98/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 Next.js 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 Next.js。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 Next.js 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// Next.js 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，Next.js 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>前端开发</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>前端开发</tag>
-        <tag>Next.js 服务端渲染(SSR)实战</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Reatful API设计最佳实践</title>
     <url>/2025/10/28/Reatful-API%E8%AE%BE%E8%AE%A1%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 Reatful 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -995,6 +1025,36 @@
         <tag>技术分享</tag>
         <tag>后端架构</tag>
         <tag>Reatful API设计最佳实践</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>RocketMQ事务消息原理与实战</title>
+    <url>/2025/07/02/RocketMQ%E4%BA%8B%E5%8A%A1%E6%B6%88%E6%81%AF%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E6%88%98/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，RocketMQ事务消息原理与实战 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 RocketMQ事务消息原理与实战 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-RocketMQ事务消息原理与实战？"><a href="#什么是-RocketMQ事务消息原理与实战？" class="headerlink" title="什么是 RocketMQ事务消息原理与实战？"></a>什么是 RocketMQ事务消息原理与实战？</h3><p>简单来说，RocketMQ事务消息原理与实战 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, RocketMQ事务消息原理与实战!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>RocketMQ事务消息原理与实战 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>后端架构</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>后端架构</tag>
+        <tag>RocketMQ事务消息原理与实战</tag>
       </tags>
   </entry>
   <entry>
@@ -1028,36 +1088,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Spring Boot 3.0新特性全面解析</title>
-    <url>/2025/12/16/Spring-Boot-3.0%E6%96%B0%E7%89%B9%E6%80%A7%E5%85%A8%E9%9D%A2%E8%A7%A3%E6%9E%90/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Spring 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Spring 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-Spring？"><a href="#什么是-Spring？" class="headerlink" title="什么是 Spring？"></a>什么是 Spring？</h3><p>简单来说，Spring 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, Spring!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>Spring 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>后端架构</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>后端架构</tag>
-        <tag>Spring Boot 3.0新特性全面解析</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Rust在前端工具链中的应用</title>
     <url>/2025/11/09/Rust%E5%9C%A8%E5%89%8D%E7%AB%AF%E5%B7%A5%E5%85%B7%E9%93%BE%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Rust在前端工具链中的应用 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Rust在前端工具链中的应用 的核心原理与应用实践。</p>
@@ -1088,21 +1118,21 @@
       </tags>
   </entry>
   <entry>
-    <title>RocketMQ事务消息原理与实战</title>
-    <url>/2025/07/02/RocketMQ%E4%BA%8B%E5%8A%A1%E6%B6%88%E6%81%AF%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E6%88%98/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，RocketMQ事务消息原理与实战 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 RocketMQ事务消息原理与实战 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-RocketMQ事务消息原理与实战？"><a href="#什么是-RocketMQ事务消息原理与实战？" class="headerlink" title="什么是 RocketMQ事务消息原理与实战？"></a>什么是 RocketMQ事务消息原理与实战？</h3><p>简单来说，RocketMQ事务消息原理与实战 是一种… （此处省略500字技术细节）…</p>
+    <title>Spring Boot 3.0新特性全面解析</title>
+    <url>/2025/12/16/Spring-Boot-3.0%E6%96%B0%E7%89%B9%E6%80%A7%E5%85%A8%E9%9D%A2%E8%A7%A3%E6%9E%90/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Spring 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Spring 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-Spring？"><a href="#什么是-Spring？" class="headerlink" title="什么是 Spring？"></a>什么是 Spring？</h3><p>简单来说，Spring 是一种… （此处省略500字技术细节）…</p>
 <h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
 <li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
 <li><strong>易用性</strong>：API设计极其人性化。</li>
 <li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
 </ol>
 <h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, RocketMQ事务消息原理与实战!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, Spring!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
 
 <h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
 <p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>RocketMQ事务消息原理与实战 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>Spring 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
 <h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
 <li>官方文档</li>
 <li>GitHub Issues</li>
@@ -1114,7 +1144,37 @@
       <tags>
         <tag>技术分享</tag>
         <tag>后端架构</tag>
-        <tag>RocketMQ事务消息原理与实战</tag>
+        <tag>Spring Boot 3.0新特性全面解析</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Three.js 3D可视化开发入门</title>
+    <url>/2025/08/17/Three.js-3D%E5%8F%AF%E8%A7%86%E5%8C%96%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Three.js 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Three.js 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-Three-js？"><a href="#什么是-Three-js？" class="headerlink" title="什么是 Three.js？"></a>什么是 Three.js？</h3><p>简单来说，Three.js 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, Three.js!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>Three.js 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>前端开发</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>前端开发</tag>
+        <tag>Three.js 3D可视化开发入门</tag>
       </tags>
   </entry>
   <entry>
@@ -1172,36 +1232,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Three.js 3D可视化开发入门</title>
-    <url>/2025/08/17/Three.js-3D%E5%8F%AF%E8%A7%86%E5%8C%96%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Three.js 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Three.js 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-Three-js？"><a href="#什么是-Three-js？" class="headerlink" title="什么是 Three.js？"></a>什么是 Three.js？</h3><p>简单来说，Three.js 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, Three.js!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>Three.js 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>前端开发</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>前端开发</tag>
-        <tag>Three.js 3D可视化开发入门</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>TypeScript 高级类型编程指南</title>
     <url>/2025/02/09/TypeScript-%E9%AB%98%E7%BA%A7%E7%B1%BB%E5%9E%8B%E7%BC%96%E7%A8%8B%E6%8C%87%E5%8D%97/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 TypeScript 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -1226,36 +1256,6 @@
         <tag>技术分享</tag>
         <tag>前端开发</tag>
         <tag>TypeScript 高级类型编程指南</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Vite原理解析：新一代前端构建工具</title>
-    <url>/2025/11/12/Vite%E5%8E%9F%E7%90%86%E8%A7%A3%E6%9E%90%EF%BC%9A%E6%96%B0%E4%B8%80%E4%BB%A3%E5%89%8D%E7%AB%AF%E6%9E%84%E5%BB%BA%E5%B7%A5%E5%85%B7/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Vite原理解析 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Vite原理解析 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-Vite原理解析？"><a href="#什么是-Vite原理解析？" class="headerlink" title="什么是 Vite原理解析？"></a>什么是 Vite原理解析？</h3><p>简单来说，Vite原理解析 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, Vite原理解析!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>Vite原理解析 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>前端开发</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>前端开发</tag>
-        <tag>Vite原理解析</tag>
       </tags>
   </entry>
   <entry>
@@ -1286,33 +1286,33 @@
       </tags>
   </entry>
   <entry>
-    <title>RAG检索增强生成技术最佳实践</title>
-    <url>/2025/01/23/RAG%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E6%8A%80%E6%9C%AF%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，RAG检索增强生成技术最佳实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 RAG检索增强生成技术最佳实践 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-RAG检索增强生成技术最佳实践？"><a href="#什么是-RAG检索增强生成技术最佳实践？" class="headerlink" title="什么是 RAG检索增强生成技术最佳实践？"></a>什么是 RAG检索增强生成技术最佳实践？</h3><p>简单来说，RAG检索增强生成技术最佳实践 是一种… （此处省略500字技术细节）…</p>
+    <title>Vite原理解析：新一代前端构建工具</title>
+    <url>/2025/11/12/Vite%E5%8E%9F%E7%90%86%E8%A7%A3%E6%9E%90%EF%BC%9A%E6%96%B0%E4%B8%80%E4%BB%A3%E5%89%8D%E7%AB%AF%E6%9E%84%E5%BB%BA%E5%B7%A5%E5%85%B7/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，Vite原理解析 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 Vite原理解析 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-Vite原理解析？"><a href="#什么是-Vite原理解析？" class="headerlink" title="什么是 Vite原理解析？"></a>什么是 Vite原理解析？</h3><p>简单来说，Vite原理解析 是一种… （此处省略500字技术细节）…</p>
 <h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
 <li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
 <li><strong>易用性</strong>：API设计极其人性化。</li>
 <li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
 </ol>
 <h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, RAG检索增强生成技术最佳实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, Vite原理解析!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
 
 <h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
 <p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>RAG检索增强生成技术最佳实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>Vite原理解析 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
 <h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
 <li>官方文档</li>
 <li>GitHub Issues</li>
 </ol>
 ]]></content>
       <categories>
-        <category>大模型</category>
+        <category>前端开发</category>
       </categories>
       <tags>
-        <tag>大模型</tag>
         <tag>技术分享</tag>
-        <tag>RAG检索增强生成技术最佳实践</tag>
+        <tag>前端开发</tag>
+        <tag>Vite原理解析</tag>
       </tags>
   </entry>
   <entry>
@@ -1400,33 +1400,6 @@
       </tags>
   </entry>
   <entry>
-    <title>使用DeepSpeed加速大模型训练</title>
-    <url>/2025/05/03/%E4%BD%BF%E7%94%A8DeepSpeed%E5%8A%A0%E9%80%9F%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 使用DeepSpeed加速大模型训练 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 使用DeepSpeed加速大模型训练。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 使用DeepSpeed加速大模型训练 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 使用DeepSpeed加速大模型训练 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，使用DeepSpeed加速大模型训练 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>大模型</category>
-      </categories>
-      <tags>
-        <tag>大模型</tag>
-        <tag>技术分享</tag>
-        <tag>使用DeepSpeed加速大模型训练</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>位运算技巧在算法竞赛中的应用</title>
     <url>/2025/01/16/%E4%BD%8D%E8%BF%90%E7%AE%97%E6%8A%80%E5%B7%A7%E5%9C%A8%E7%AE%97%E6%B3%95%E7%AB%9E%E8%B5%9B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，位运算技巧在算法竞赛中的应用 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 位运算技巧在算法竞赛中的应用 的核心原理与应用实践。</p>
@@ -1454,6 +1427,60 @@
         <tag>技术分享</tag>
         <tag>算法与数据结构</tag>
         <tag>位运算技巧在算法竞赛中的应用</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用DeepSpeed加速大模型训练</title>
+    <url>/2025/05/03/%E4%BD%BF%E7%94%A8DeepSpeed%E5%8A%A0%E9%80%9F%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 使用DeepSpeed加速大模型训练 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 使用DeepSpeed加速大模型训练。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 使用DeepSpeed加速大模型训练 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 使用DeepSpeed加速大模型训练 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，使用DeepSpeed加速大模型训练 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>大模型</category>
+      </categories>
+      <tags>
+        <tag>大模型</tag>
+        <tag>技术分享</tag>
+        <tag>使用DeepSpeed加速大模型训练</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>分布式锁的实现方案对比(Redis/Zookeeper)</title>
+    <url>/2025/03/09/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88%E5%AF%B9%E6%AF%94(Redis-Zookeeper)/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 分布式锁的实现方案对比(Redis&#x2F;Zookeeper) 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 分布式锁的实现方案对比(Redis&#x2F;Zookeeper)。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 分布式锁的实现方案对比(Redis&#x2F;Zookeeper) 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 分布式锁的实现方案对比(Redis/Zookeeper) 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，分布式锁的实现方案对比(Redis&#x2F;Zookeeper) 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>后端架构</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>后端架构</tag>
+        <tag>分布式锁的实现方案对比(Redis/Zookeeper)</tag>
       </tags>
   </entry>
   <entry>
@@ -1514,10 +1541,10 @@
       </tags>
   </entry>
   <entry>
-    <title>分布式锁的实现方案对比(Redis/Zookeeper)</title>
-    <url>/2025/03/09/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88%E5%AF%B9%E6%AF%94(Redis-Zookeeper)/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 分布式锁的实现方案对比(Redis&#x2F;Zookeeper) 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 分布式锁的实现方案对比(Redis&#x2F;Zookeeper)。</p>
+    <title>动态规划(DP)解题套路与经典例题</title>
+    <url>/2025/11/15/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92(DP)%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E7%BB%8F%E5%85%B8%E4%BE%8B%E9%A2%98/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 动态规划(DP)解题套路与经典例题 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 动态规划(DP)解题套路与经典例题。</p>
 <h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
 <p>系统的核心模块包括：</p>
 <ul>
@@ -1525,19 +1552,19 @@
 <li><strong>逻辑层</strong>：处理核心业务</li>
 <li><strong>数据层</strong>：持久化存储</li>
 </ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 分布式锁的实现方案对比(Redis&#x2F;Zookeeper) 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 分布式锁的实现方案对比(Redis/Zookeeper) 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 动态规划(DP)解题套路与经典例题 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 动态规划(DP)解题套路与经典例题 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 <h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，分布式锁的实现方案对比(Redis&#x2F;Zookeeper) 还将在更多场景发挥作用。</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，动态规划(DP)解题套路与经典例题 还将在更多场景发挥作用。</p>
 ]]></content>
       <categories>
-        <category>后端架构</category>
+        <category>算法与数据结构</category>
       </categories>
       <tags>
         <tag>技术分享</tag>
-        <tag>后端架构</tag>
-        <tag>分布式锁的实现方案对比(Redis/Zookeeper)</tag>
+        <tag>算法与数据结构</tag>
+        <tag>动态规划(DP)解题套路与经典例题</tag>
       </tags>
   </entry>
   <entry>
@@ -1565,33 +1592,6 @@
         <tag>技术分享</tag>
         <tag>前端开发</tag>
         <tag>前端工程化</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>动态规划(DP)解题套路与经典例题</title>
-    <url>/2025/11/15/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92(DP)%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E7%BB%8F%E5%85%B8%E4%BE%8B%E9%A2%98/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 动态规划(DP)解题套路与经典例题 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 动态规划(DP)解题套路与经典例题。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 动态规划(DP)解题套路与经典例题 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 动态规划(DP)解题套路与经典例题 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，动态规划(DP)解题套路与经典例题 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>算法与数据结构</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>算法与数据结构</tag>
-        <tag>动态规划(DP)解题套路与经典例题</tag>
       </tags>
   </entry>
   <entry>
@@ -1625,36 +1625,6 @@
       </tags>
   </entry>
   <entry>
-    <title>回溯算法解决全排列与N皇后问题</title>
-    <url>/2025/06/06/%E5%9B%9E%E6%BA%AF%E7%AE%97%E6%B3%95%E8%A7%A3%E5%86%B3%E5%85%A8%E6%8E%92%E5%88%97%E4%B8%8EN%E7%9A%87%E5%90%8E%E9%97%AE%E9%A2%98/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，回溯算法解决全排列与N皇后问题 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 回溯算法解决全排列与N皇后问题 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-回溯算法解决全排列与N皇后问题？"><a href="#什么是-回溯算法解决全排列与N皇后问题？" class="headerlink" title="什么是 回溯算法解决全排列与N皇后问题？"></a>什么是 回溯算法解决全排列与N皇后问题？</h3><p>简单来说，回溯算法解决全排列与N皇后问题 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 回溯算法解决全排列与N皇后问题!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>回溯算法解决全排列与N皇后问题 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>算法与数据结构</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>算法与数据结构</tag>
-        <tag>回溯算法解决全排列与N皇后问题</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>向量数据库Milvus与Pinecone对比</title>
     <url>/2025/05/09/%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93Milvus%E4%B8%8EPinecone%E5%AF%B9%E6%AF%94/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，向量数据库Milvus与Pinecone对比 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 向量数据库Milvus与Pinecone对比 的核心原理与应用实践。</p>
@@ -1685,6 +1655,36 @@
       </tags>
   </entry>
   <entry>
+    <title>回溯算法解决全排列与N皇后问题</title>
+    <url>/2025/06/06/%E5%9B%9E%E6%BA%AF%E7%AE%97%E6%B3%95%E8%A7%A3%E5%86%B3%E5%85%A8%E6%8E%92%E5%88%97%E4%B8%8EN%E7%9A%87%E5%90%8E%E9%97%AE%E9%A2%98/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，回溯算法解决全排列与N皇后问题 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 回溯算法解决全排列与N皇后问题 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-回溯算法解决全排列与N皇后问题？"><a href="#什么是-回溯算法解决全排列与N皇后问题？" class="headerlink" title="什么是 回溯算法解决全排列与N皇后问题？"></a>什么是 回溯算法解决全排列与N皇后问题？</h3><p>简单来说，回溯算法解决全排列与N皇后问题 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 回溯算法解决全排列与N皇后问题!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>回溯算法解决全排列与N皇后问题 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>算法与数据结构</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>算法与数据结构</tag>
+        <tag>回溯算法解决全排列与N皇后问题</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>图论算法：Dijkstra与Floyd详解</title>
     <url>/2025/05/22/%E5%9B%BE%E8%AE%BA%E7%AE%97%E6%B3%95%EF%BC%9ADijkstra%E4%B8%8EFloyd%E8%AF%A6%E8%A7%A3/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，图论算法 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 图论算法 的核心原理与应用实践。</p>
@@ -1712,36 +1712,6 @@
         <tag>技术分享</tag>
         <tag>算法与数据结构</tag>
         <tag>图论算法</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>大模型微调技术(LoRA/QLoRA)详解</title>
-    <url>/2025/05/13/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BE%AE%E8%B0%83%E6%8A%80%E6%9C%AF(LoRA-QLoRA)%E8%AF%A6%E8%A7%A3/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，大模型微调技术(LoRA&#x2F;QLoRA)详解 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 大模型微调技术(LoRA&#x2F;QLoRA)详解 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-大模型微调技术-LoRA-QLoRA-详解？"><a href="#什么是-大模型微调技术-LoRA-QLoRA-详解？" class="headerlink" title="什么是 大模型微调技术(LoRA&#x2F;QLoRA)详解？"></a>什么是 大模型微调技术(LoRA&#x2F;QLoRA)详解？</h3><p>简单来说，大模型微调技术(LoRA&#x2F;QLoRA)详解 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 大模型微调技术(LoRA/QLoRA)详解!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>大模型微调技术(LoRA&#x2F;QLoRA)详解 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>大模型</category>
-      </categories>
-      <tags>
-        <tag>大模型</tag>
-        <tag>技术分享</tag>
-        <tag>大模型微调技术(LoRA/QLoRA)详解</tag>
       </tags>
   </entry>
   <entry>
@@ -1901,21 +1871,21 @@
       </tags>
   </entry>
   <entry>
-    <title>大模型量化技术：从FP16到INT4</title>
-    <url>/2025/04/26/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%87%8F%E5%8C%96%E6%8A%80%E6%9C%AF%EF%BC%9A%E4%BB%8EFP16%E5%88%B0INT4/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，大模型量化技术 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 大模型量化技术 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-大模型量化技术？"><a href="#什么是-大模型量化技术？" class="headerlink" title="什么是 大模型量化技术？"></a>什么是 大模型量化技术？</h3><p>简单来说，大模型量化技术 是一种… （此处省略500字技术细节）…</p>
+    <title>大模型微调技术(LoRA/QLoRA)详解</title>
+    <url>/2025/05/13/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BE%AE%E8%B0%83%E6%8A%80%E6%9C%AF(LoRA-QLoRA)%E8%AF%A6%E8%A7%A3/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，大模型微调技术(LoRA&#x2F;QLoRA)详解 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 大模型微调技术(LoRA&#x2F;QLoRA)详解 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-大模型微调技术-LoRA-QLoRA-详解？"><a href="#什么是-大模型微调技术-LoRA-QLoRA-详解？" class="headerlink" title="什么是 大模型微调技术(LoRA&#x2F;QLoRA)详解？"></a>什么是 大模型微调技术(LoRA&#x2F;QLoRA)详解？</h3><p>简单来说，大模型微调技术(LoRA&#x2F;QLoRA)详解 是一种… （此处省略500字技术细节）…</p>
 <h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
 <li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
 <li><strong>易用性</strong>：API设计极其人性化。</li>
 <li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
 </ol>
 <h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 大模型量化技术!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 大模型微调技术(LoRA/QLoRA)详解!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
 
 <h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
 <p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>大模型量化技术 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>大模型微调技术(LoRA&#x2F;QLoRA)详解 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
 <h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
 <li>官方文档</li>
 <li>GitHub Issues</li>
@@ -1927,34 +1897,7 @@
       <tags>
         <tag>大模型</tag>
         <tag>技术分享</tag>
-        <tag>大模型量化技术</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>小程序性能优化与底层原理</title>
-    <url>/2025/07/03/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%B8%8E%E5%BA%95%E5%B1%82%E5%8E%9F%E7%90%86/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 小程序性能优化与底层原理 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 小程序性能优化与底层原理。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 小程序性能优化与底层原理 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 小程序性能优化与底层原理 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，小程序性能优化与底层原理 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>前端开发</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>前端开发</tag>
-        <tag>小程序性能优化与底层原理</tag>
+        <tag>大模型微调技术(LoRA/QLoRA)详解</tag>
       </tags>
   </entry>
   <entry>
@@ -1988,6 +1931,36 @@
       </tags>
   </entry>
   <entry>
+    <title>大模型量化技术：从FP16到INT4</title>
+    <url>/2025/04/26/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%87%8F%E5%8C%96%E6%8A%80%E6%9C%AF%EF%BC%9A%E4%BB%8EFP16%E5%88%B0INT4/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，大模型量化技术 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 大模型量化技术 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-大模型量化技术？"><a href="#什么是-大模型量化技术？" class="headerlink" title="什么是 大模型量化技术？"></a>什么是 大模型量化技术？</h3><p>简单来说，大模型量化技术 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 大模型量化技术!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>大模型量化技术 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>大模型</category>
+      </categories>
+      <tags>
+        <tag>大模型</tag>
+        <tag>技术分享</tag>
+        <tag>大模型量化技术</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>布隆过滤器(Bloom Filter)详解</title>
     <url>/2025/03/08/%E5%B8%83%E9%9A%86%E8%BF%87%E6%BB%A4%E5%99%A8(Bloom-Filter)%E8%AF%A6%E8%A7%A3/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，布隆过滤器(Bloom 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 布隆过滤器(Bloom 的核心原理与应用实践。</p>
@@ -2015,6 +1988,33 @@
         <tag>技术分享</tag>
         <tag>算法与数据结构</tag>
         <tag>布隆过滤器(Bloom Filter)详解</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>小程序性能优化与底层原理</title>
+    <url>/2025/07/03/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%B8%8E%E5%BA%95%E5%B1%82%E5%8E%9F%E7%90%86/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 小程序性能优化与底层原理 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 小程序性能优化与底层原理。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 小程序性能优化与底层原理 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 小程序性能优化与底层原理 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，小程序性能优化与底层原理 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>前端开发</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>前端开发</tag>
+        <tag>小程序性能优化与底层原理</tag>
       </tags>
   </entry>
   <entry>
@@ -2102,33 +2102,6 @@
       </tags>
   </entry>
   <entry>
-    <title>微前端架构qiankun实战与原理</title>
-    <url>/2025/04/28/%E5%BE%AE%E5%89%8D%E7%AB%AF%E6%9E%B6%E6%9E%84qiankun%E5%AE%9E%E6%88%98%E4%B8%8E%E5%8E%9F%E7%90%86/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 微前端架构qiankun实战与原理 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 微前端架构qiankun实战与原理。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 微前端架构qiankun实战与原理 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 微前端架构qiankun实战与原理 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，微前端架构qiankun实战与原理 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>前端开发</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>前端开发</tag>
-        <tag>微前端架构qiankun实战与原理</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>强化学习HFRL在大模型对齐中的应用</title>
     <url>/2025/08/10/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0HFRL%E5%9C%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 强化学习HFRL在大模型对齐中的应用 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -2153,6 +2126,33 @@
         <tag>大模型</tag>
         <tag>技术分享</tag>
         <tag>强化学习HFRL在大模型对齐中的应用</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>微前端架构qiankun实战与原理</title>
+    <url>/2025/04/28/%E5%BE%AE%E5%89%8D%E7%AB%AF%E6%9E%B6%E6%9E%84qiankun%E5%AE%9E%E6%88%98%E4%B8%8E%E5%8E%9F%E7%90%86/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 微前端架构qiankun实战与原理 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 微前端架构qiankun实战与原理。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 微前端架构qiankun实战与原理 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 微前端架构qiankun实战与原理 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，微前端架构qiankun实战与原理 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>前端开发</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>前端开发</tag>
+        <tag>微前端架构qiankun实战与原理</tag>
       </tags>
   </entry>
   <entry>
@@ -2186,6 +2186,33 @@
       </tags>
   </entry>
   <entry>
+    <title>技术管理：从独立贡献者到团队Leader</title>
+    <url>/2025/11/22/%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%EF%BC%9A%E4%BB%8E%E7%8B%AC%E7%AB%8B%E8%B4%A1%E7%8C%AE%E8%80%85%E5%88%B0%E5%9B%A2%E9%98%9FLeader/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 技术管理 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 技术管理。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 技术管理 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 技术管理 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，技术管理 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>生活与思考</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>生活与思考</tag>
+        <tag>技术管理</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>我的2025年终总结</title>
     <url>/2025/05/13/%E6%88%91%E7%9A%842025%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 我的2025年终总结 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -2213,30 +2240,33 @@
       </tags>
   </entry>
   <entry>
-    <title>技术管理：从独立贡献者到团队Leader</title>
-    <url>/2025/11/22/%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%EF%BC%9A%E4%BB%8E%E7%8B%AC%E7%AB%8B%E8%B4%A1%E7%8C%AE%E8%80%85%E5%88%B0%E5%9B%A2%E9%98%9FLeader/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 技术管理 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 技术管理。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 技术管理 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 技术管理 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+    <title>提示工程(Prompt Engineering)高级指南</title>
+    <url>/2025/03/25/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B(Prompt-Engineering)%E9%AB%98%E7%BA%A7%E6%8C%87%E5%8D%97/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，提示工程(Prompt 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 提示工程(Prompt 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-提示工程-Prompt？"><a href="#什么是-提示工程-Prompt？" class="headerlink" title="什么是 提示工程(Prompt？"></a>什么是 提示工程(Prompt？</h3><p>简单来说，提示工程(Prompt 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 提示工程(Prompt!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
 
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，技术管理 还将在更多场景发挥作用。</p>
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>提示工程(Prompt 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
 ]]></content>
       <categories>
-        <category>生活与思考</category>
+        <category>大模型</category>
       </categories>
       <tags>
+        <tag>大模型</tag>
         <tag>技术分享</tag>
-        <tag>生活与思考</tag>
-        <tag>技术管理</tag>
+        <tag>提示工程(Prompt Engineering)高级指南</tag>
       </tags>
   </entry>
   <entry>
@@ -2346,34 +2376,9 @@
       </tags>
   </entry>
   <entry>
-    <title>提示工程(Prompt Engineering)高级指南</title>
-    <url>/2025/03/25/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B(Prompt-Engineering)%E9%AB%98%E7%BA%A7%E6%8C%87%E5%8D%97/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，提示工程(Prompt 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 提示工程(Prompt 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-提示工程-Prompt？"><a href="#什么是-提示工程-Prompt？" class="headerlink" title="什么是 提示工程(Prompt？"></a>什么是 提示工程(Prompt？</h3><p>简单来说，提示工程(Prompt 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 提示工程(Prompt!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>提示工程(Prompt 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>大模型</category>
-      </categories>
-      <tags>
-        <tag>大模型</tag>
-        <tag>技术分享</tag>
-        <tag>提示工程(Prompt Engineering)高级指南</tag>
-      </tags>
+    <title>数组理论基础</title>
+    <url>/2026/01/15/%E6%95%B0%E7%BB%84%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80/</url>
+    <content><![CDATA[]]></content>
   </entry>
   <entry>
     <title>数据库读写分离与分库分表策略</title>
@@ -2401,16 +2406,6 @@
         <tag>后端架构</tag>
         <tag>数据库读写分离与分库分表策略</tag>
       </tags>
-  </entry>
-  <entry>
-    <title>数组理论基础</title>
-    <url>/2026/01/15/%E6%95%B0%E7%BB%84%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80/</url>
-    <content><![CDATA[]]></content>
-  </entry>
-  <entry>
-    <title>数组理论基础2</title>
-    <url>/2026/01/15/%E6%95%B0%E7%BB%84%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%802/</url>
-    <content><![CDATA[]]></content>
   </entry>
   <entry>
     <title>时间管理：番茄工作法与GTD实践</title>
@@ -2443,6 +2438,11 @@
       </tags>
   </entry>
   <entry>
+    <title>数组理论基础2</title>
+    <url>/2026/01/15/%E6%95%B0%E7%BB%84%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%802/</url>
+    <content><![CDATA[]]></content>
+  </entry>
+  <entry>
     <title>浏览器渲染原理与重绘重排</title>
     <url>/2025/09/05/%E6%B5%8F%E8%A7%88%E5%99%A8%E6%B8%B2%E6%9F%93%E5%8E%9F%E7%90%86%E4%B8%8E%E9%87%8D%E7%BB%98%E9%87%8D%E6%8E%92/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，浏览器渲染原理与重绘重排 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 浏览器渲染原理与重绘重排 的核心原理与应用实践。</p>
@@ -2470,33 +2470,6 @@
         <tag>技术分享</tag>
         <tag>前端开发</tag>
         <tag>浏览器渲染原理与重绘重排</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>深入理解Java虚拟机(JVM)内存模型</title>
-    <url>/2026/01/08/%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3Java%E8%99%9A%E6%8B%9F%E6%9C%BA(JVM)%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 深入理解Java虚拟机(JVM)内存模型 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 深入理解Java虚拟机(JVM)内存模型。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 深入理解Java虚拟机(JVM)内存模型 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 深入理解Java虚拟机(JVM)内存模型 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，深入理解Java虚拟机(JVM)内存模型 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>后端架构</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>后端架构</tag>
-        <tag>深入理解Java虚拟机(JVM)内存模型</tag>
       </tags>
   </entry>
   <entry>
@@ -2530,6 +2503,33 @@
       </tags>
   </entry>
   <entry>
+    <title>深入理解Java虚拟机(JVM)内存模型</title>
+    <url>/2026/01/08/%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3Java%E8%99%9A%E6%8B%9F%E6%9C%BA(JVM)%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 深入理解Java虚拟机(JVM)内存模型 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 深入理解Java虚拟机(JVM)内存模型。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 深入理解Java虚拟机(JVM)内存模型 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 深入理解Java虚拟机(JVM)内存模型 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，深入理解Java虚拟机(JVM)内存模型 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>后端架构</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>后端架构</tag>
+        <tag>深入理解Java虚拟机(JVM)内存模型</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>深度工作：如何在碎片化时代保持专注</title>
     <url>/2025/03/31/%E6%B7%B1%E5%BA%A6%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%E7%A2%8E%E7%89%87%E5%8C%96%E6%97%B6%E4%BB%A3%E4%BF%9D%E6%8C%81%E4%B8%93%E6%B3%A8/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，深度工作 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 深度工作 的核心原理与应用实践。</p>
@@ -2560,6 +2560,33 @@
       </tags>
   </entry>
   <entry>
+    <title>生活与思考领域的探索与实践 Part 316</title>
+    <url>/2025/10/07/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-316/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 生活与思考领域的探索与实践 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 生活与思考领域的探索与实践。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 生活与思考领域的探索与实践 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 生活与思考领域的探索与实践 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，生活与思考领域的探索与实践 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>生活与思考</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>生活与思考</tag>
+        <tag>生活与思考领域的探索与实践 Part 316</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>生活与思考领域的探索与实践 Part 111</title>
     <url>/2025/10/12/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-111/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，生活与思考领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 生活与思考领域的探索与实践 的核心原理与应用实践。</p>
@@ -2587,33 +2614,6 @@
         <tag>技术分享</tag>
         <tag>生活与思考</tag>
         <tag>生活与思考领域的探索与实践 Part 111</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>生活与思考领域的探索与实践 Part 316</title>
-    <url>/2025/10/07/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-316/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 生活与思考领域的探索与实践 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 生活与思考领域的探索与实践。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 生活与思考领域的探索与实践 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 生活与思考领域的探索与实践 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，生活与思考领域的探索与实践 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>生活与思考</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>生活与思考</tag>
-        <tag>生活与思考领域的探索与实践 Part 316</tag>
       </tags>
   </entry>
   <entry>
@@ -2701,36 +2701,6 @@
       </tags>
   </entry>
   <entry>
-    <title>生活与思考领域的探索与实践 Part 419</title>
-    <url>/2025/09/14/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-419/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，生活与思考领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 生活与思考领域的探索与实践 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-生活与思考领域的探索与实践？"><a href="#什么是-生活与思考领域的探索与实践？" class="headerlink" title="什么是 生活与思考领域的探索与实践？"></a>什么是 生活与思考领域的探索与实践？</h3><p>简单来说，生活与思考领域的探索与实践 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 生活与思考领域的探索与实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>生活与思考领域的探索与实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>生活与思考</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>生活与思考</tag>
-        <tag>生活与思考领域的探索与实践 Part 419</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>生活与思考领域的探索与实践 Part 501</title>
     <url>/2025/03/10/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-501/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，生活与思考领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 生活与思考领域的探索与实践 的核心原理与应用实践。</p>
@@ -2788,6 +2758,36 @@
       </tags>
   </entry>
   <entry>
+    <title>生活与思考领域的探索与实践 Part 419</title>
+    <url>/2025/09/14/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-419/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，生活与思考领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 生活与思考领域的探索与实践 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-生活与思考领域的探索与实践？"><a href="#什么是-生活与思考领域的探索与实践？" class="headerlink" title="什么是 生活与思考领域的探索与实践？"></a>什么是 生活与思考领域的探索与实践？</h3><p>简单来说，生活与思考领域的探索与实践 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 生活与思考领域的探索与实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>生活与思考领域的探索与实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>生活与思考</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>生活与思考</tag>
+        <tag>生活与思考领域的探索与实践 Part 419</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>生活与思考领域的探索与实践 Part 626</title>
     <url>/2025/07/15/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-626/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 生活与思考领域的探索与实践 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -2842,6 +2842,36 @@
         <tag>技术分享</tag>
         <tag>生活与思考</tag>
         <tag>生活与思考领域的探索与实践 Part 775</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>生活与思考领域的探索与实践 Part 930</title>
+    <url>/2025/05/14/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-930/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，生活与思考领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 生活与思考领域的探索与实践 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-生活与思考领域的探索与实践？"><a href="#什么是-生活与思考领域的探索与实践？" class="headerlink" title="什么是 生活与思考领域的探索与实践？"></a>什么是 生活与思考领域的探索与实践？</h3><p>简单来说，生活与思考领域的探索与实践 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 生活与思考领域的探索与实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>生活与思考领域的探索与实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
+]]></content>
+      <categories>
+        <category>生活与思考</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>生活与思考</tag>
+        <tag>生活与思考领域的探索与实践 Part 930</tag>
       </tags>
   </entry>
   <entry>
@@ -2905,36 +2935,6 @@
       </tags>
   </entry>
   <entry>
-    <title>生活与思考领域的探索与实践 Part 930</title>
-    <url>/2025/05/14/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%80%9D%E8%80%83%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-930/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，生活与思考领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 生活与思考领域的探索与实践 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-生活与思考领域的探索与实践？"><a href="#什么是-生活与思考领域的探索与实践？" class="headerlink" title="什么是 生活与思考领域的探索与实践？"></a>什么是 生活与思考领域的探索与实践？</h3><p>简单来说，生活与思考领域的探索与实践 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 生活与思考领域的探索与实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>生活与思考领域的探索与实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>生活与思考</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>生活与思考</tag>
-        <tag>生活与思考领域的探索与实践 Part 930</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>程序员的自我修养：如何保持持续学习</title>
     <url>/2025/01/16/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E8%87%AA%E6%88%91%E4%BF%AE%E5%85%BB%EF%BC%9A%E5%A6%82%E4%BD%95%E4%BF%9D%E6%8C%81%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 程序员的自我修养 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -2992,36 +2992,6 @@
       </tags>
   </entry>
   <entry>
-    <title>算法与数据结构领域的探索与实践 Part 186</title>
-    <url>/2025/08/25/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-186/</url>
-    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，算法与数据结构领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 算法与数据结构领域的探索与实践 的核心原理与应用实践。</p>
-<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-算法与数据结构领域的探索与实践？"><a href="#什么是-算法与数据结构领域的探索与实践？" class="headerlink" title="什么是 算法与数据结构领域的探索与实践？"></a>什么是 算法与数据结构领域的探索与实践？</h3><p>简单来说，算法与数据结构领域的探索与实践 是一种… （此处省略500字技术细节）…</p>
-<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
-<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
-<li><strong>易用性</strong>：API设计极其人性化。</li>
-<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
-</ol>
-<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
-<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 算法与数据结构领域的探索与实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
-<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>算法与数据结构领域的探索与实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
-<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
-<li>官方文档</li>
-<li>GitHub Issues</li>
-</ol>
-]]></content>
-      <categories>
-        <category>算法与数据结构</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>算法与数据结构</tag>
-        <tag>算法与数据结构领域的探索与实践 Part 186</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>算法与数据结构领域的探索与实践 Part 121</title>
     <url>/2025/05/28/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-121/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，算法与数据结构领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 算法与数据结构领域的探索与实践 的核心原理与应用实践。</p>
@@ -3052,22 +3022,25 @@
       </tags>
   </entry>
   <entry>
-    <title>算法与数据结构领域的探索与实践 Part 200</title>
-    <url>/2025/05/07/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-200/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 算法与数据结构领域的探索与实践 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 算法与数据结构领域的探索与实践。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 算法与数据结构领域的探索与实践 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 算法与数据结构领域的探索与实践 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+    <title>算法与数据结构领域的探索与实践 Part 186</title>
+    <url>/2025/08/25/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-186/</url>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在当今快速发展的技术领域，算法与数据结构领域的探索与实践 已经成为了一个不可忽视的重要方向。本文将结合我的实际项目经验，深入探讨 算法与数据结构领域的探索与实践 的核心原理与应用实践。</p>
+<h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><h3 id="什么是-算法与数据结构领域的探索与实践？"><a href="#什么是-算法与数据结构领域的探索与实践？" class="headerlink" title="什么是 算法与数据结构领域的探索与实践？"></a>什么是 算法与数据结构领域的探索与实践？</h3><p>简单来说，算法与数据结构领域的探索与实践 是一种… （此处省略500字技术细节）…</p>
+<h3 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h3><ol>
+<li><strong>高性能</strong>：经过测试，效率提升了30%。</li>
+<li><strong>易用性</strong>：API设计极其人性化。</li>
+<li><strong>社区活跃</strong>：拥有庞大的开发者生态。</li>
+</ol>
+<h2 id="实战演示"><a href="#实战演示" class="headerlink" title="实战演示"></a>实战演示</h2><p>下面我们通过一个具体的代码示例来演示：</p>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">main</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, 算法与数据结构领域的探索与实践!&quot;</span>)</span><br><span class="line">    <span class="comment"># 这里是核心逻辑实现</span></span><br><span class="line">    <span class="comment"># ...</span></span><br></pre></td></tr></table></figure>
 
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，算法与数据结构领域的探索与实践 还将在更多场景发挥作用。</p>
+<h2 id="遇到的坑与解决方案"><a href="#遇到的坑与解决方案" class="headerlink" title="遇到的坑与解决方案"></a>遇到的坑与解决方案</h2><h3 id="问题一：内存泄漏"><a href="#问题一：内存泄漏" class="headerlink" title="问题一：内存泄漏"></a>问题一：内存泄漏</h3><p>在早期版本中，我们发现…</p>
+<p><strong>解决方案</strong>：使用弱引用(WeakReference)解决…</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>算法与数据结构领域的探索与实践 是一项非常值得投资的技术。希望本文能对大家有所帮助。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><ol>
+<li>官方文档</li>
+<li>GitHub Issues</li>
+</ol>
 ]]></content>
       <categories>
         <category>算法与数据结构</category>
@@ -3075,7 +3048,7 @@
       <tags>
         <tag>技术分享</tag>
         <tag>算法与数据结构</tag>
-        <tag>算法与数据结构领域的探索与实践 Part 200</tag>
+        <tag>算法与数据结构领域的探索与实践 Part 186</tag>
       </tags>
   </entry>
   <entry>
@@ -3109,6 +3082,33 @@
       </tags>
   </entry>
   <entry>
+    <title>算法与数据结构领域的探索与实践 Part 200</title>
+    <url>/2025/05/07/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%AE%9E%E8%B7%B5-Part-200/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 算法与数据结构领域的探索与实践 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 算法与数据结构领域的探索与实践。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 算法与数据结构领域的探索与实践 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 算法与数据结构领域的探索与实践 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，算法与数据结构领域的探索与实践 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>算法与数据结构</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>算法与数据结构</tag>
+        <tag>算法与数据结构领域的探索与实践 Part 200</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>红黑树(RBTree)原理与手写实现</title>
     <url>/2025/02/10/%E7%BA%A2%E9%BB%91%E6%A0%91(RBTree)%E5%8E%9F%E7%90%86%E4%B8%8E%E6%89%8B%E5%86%99%E5%AE%9E%E7%8E%B0/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 红黑树(RBTree)原理与手写实现 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -3133,33 +3133,6 @@
         <tag>技术分享</tag>
         <tag>算法与数据结构</tag>
         <tag>红黑树(RBTree)原理与手写实现</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>读书笔记：《黑客与画家》</title>
-    <url>/2025/01/18/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%9A%E3%80%8A%E9%BB%91%E5%AE%A2%E4%B8%8E%E7%94%BB%E5%AE%B6%E3%80%8B/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 读书笔记 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 读书笔记。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 读书笔记 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 读书笔记 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，读书笔记 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>生活与思考</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>生活与思考</tag>
-        <tag>读书笔记</tag>
       </tags>
   </entry>
   <entry>
@@ -3190,33 +3163,6 @@
       </tags>
   </entry>
   <entry>
-    <title>高并发系统设计之限流与熔断</title>
-    <url>/2025/06/09/%E9%AB%98%E5%B9%B6%E5%8F%91%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E4%B9%8B%E9%99%90%E6%B5%81%E4%B8%8E%E7%86%94%E6%96%AD/</url>
-    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 高并发系统设计之限流与熔断 的技术架构，并对比了同类竞品的优劣势。</p>
-<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 高并发系统设计之限流与熔断。</p>
-<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
-<p>系统的核心模块包括：</p>
-<ul>
-<li><strong>接入层</strong>：负责流量清洗</li>
-<li><strong>逻辑层</strong>：处理核心业务</li>
-<li><strong>数据层</strong>：持久化存储</li>
-</ul>
-<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 高并发系统设计之限流与熔断 的关键算法，我们进行了深度定制…</p>
-<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 高并发系统设计之限流与熔断 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
-<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，高并发系统设计之限流与熔断 还将在更多场景发挥作用。</p>
-]]></content>
-      <categories>
-        <category>后端架构</category>
-      </categories>
-      <tags>
-        <tag>技术分享</tag>
-        <tag>后端架构</tag>
-        <tag>高并发系统设计之限流与熔断</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>贪心算法在区间调度中的应用</title>
     <url>/2025/05/22/%E8%B4%AA%E5%BF%83%E7%AE%97%E6%B3%95%E5%9C%A8%E5%8C%BA%E9%97%B4%E8%B0%83%E5%BA%A6%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8/</url>
     <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 贪心算法在区间调度中的应用 的技术架构，并对比了同类竞品的优劣势。</p>
@@ -3241,6 +3187,60 @@
         <tag>技术分享</tag>
         <tag>算法与数据结构</tag>
         <tag>贪心算法在区间调度中的应用</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记：《黑客与画家》</title>
+    <url>/2025/01/18/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%9A%E3%80%8A%E9%BB%91%E5%AE%A2%E4%B8%8E%E7%94%BB%E5%AE%B6%E3%80%8B/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 读书笔记 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 读书笔记。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 读书笔记 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 读书笔记 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，读书笔记 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>生活与思考</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>生活与思考</tag>
+        <tag>读书笔记</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>高并发系统设计之限流与熔断</title>
+    <url>/2025/06/09/%E9%AB%98%E5%B9%B6%E5%8F%91%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E4%B9%8B%E9%99%90%E6%B5%81%E4%B8%8E%E7%86%94%E6%96%AD/</url>
+    <content><![CDATA[<h2 id="摘要"><a href="#摘要" class="headerlink" title="摘要"></a>摘要</h2><p>本文详细分析了 高并发系统设计之限流与熔断 的技术架构，并对比了同类竞品的优劣势。</p>
+<h2 id="技术背景"><a href="#技术背景" class="headerlink" title="技术背景"></a>技术背景</h2><p>随着业务规模的扩张，传统的解决方案已经无法满足需求，因此我们引入了 高并发系统设计之限流与熔断。</p>
+<h2 id="架构设计"><a href="#架构设计" class="headerlink" title="架构设计"></a>架构设计</h2><p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="架构图"></p>
+<p>系统的核心模块包括：</p>
+<ul>
+<li><strong>接入层</strong>：负责流量清洗</li>
+<li><strong>逻辑层</strong>：处理核心业务</li>
+<li><strong>数据层</strong>：持久化存储</li>
+</ul>
+<h2 id="深度解析"><a href="#深度解析" class="headerlink" title="深度解析"></a>深度解析</h2><p>对于 高并发系统设计之限流与熔断 的关键算法，我们进行了深度定制…</p>
+<figure class="highlight java"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Service</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">run</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="comment">// 高并发系统设计之限流与熔断 核心逻辑</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="性能压测"><a href="#性能压测" class="headerlink" title="性能压测"></a>性能压测</h2><p>我们使用 JMeter 进行了 1000 并发的压测…</p>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>展望未来，高并发系统设计之限流与熔断 还将在更多场景发挥作用。</p>
+]]></content>
+      <categories>
+        <category>后端架构</category>
+      </categories>
+      <tags>
+        <tag>技术分享</tag>
+        <tag>后端架构</tag>
+        <tag>高并发系统设计之限流与熔断</tag>
       </tags>
   </entry>
 </search>
